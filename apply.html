@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply | North Star Logistics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Viga&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-star">&#9733;</span>
+        <span>North Star <span class="accent">Logistics</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="fleet.html">Fleet</a></li>
+        <li><a href="convoys.html">Convoys</a></li>
+        <li><a href="apply.html" class="nav-cta active">Apply Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Driver <span>Application</span></h1>
+      <p>Ready to run under the North Star banner? Fill out the form below to apply for our ATS or ETS2 division.</p>
+    </section>
+
+    <section class="container">
+      <div class="form-card">
+        <form id="driver-application">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="driver-name">Driver Name / Alias</label>
+              <input type="text" id="driver-name" name="driver_name" placeholder="e.g., NorthernHauler" required>
+            </div>
+            <div class="form-group">
+              <label for="discord">Discord Username</label>
+              <input type="text" id="discord" name="discord" placeholder="e.g., username" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="division">Preferred Division</label>
+              <select id="division" name="division" required>
+                <option value="Both ATS & ETS2">Both ATS &amp; ETS2</option>
+                <option value="American Truck Simulator">American Truck Simulator (ATS)</option>
+                <option value="Euro Truck Simulator 2">Euro Truck Simulator 2 (ETS2)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="truckersmp">TruckersMP Profile Link (Optional)</label>
+              <input type="url" id="truckersmp" name="truckersmp" placeholder="https://truckersmp.com/user/...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Why do you want to join North Star Logistics?</label>
+            <textarea id="experience" name="experience" placeholder="Tell us about your trucking experience, favorite trucks, and availability..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <span>North Star Logistics</span>. All Rights Reserved. | ATS &amp; ETS2 Virtual Trucking Company</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
